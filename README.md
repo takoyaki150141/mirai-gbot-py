@@ -27,7 +27,7 @@ Python 3.9 以上で動作します。非同期クライアントを使う場合
 
 ## インストール
 
-GitHub から取得して、このディレクトリでインストールします。
+次のコマンドで GitHub から取得し、インストールします。
 
 ```bash
 git clone https://github.com/takoyaki150141/mirai-gbot-py.git
